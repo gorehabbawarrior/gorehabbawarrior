@@ -1,0 +1,1399 @@
+{
+  "animation_json": {
+    "files": [
+      {
+        "url": "assets/animations.json",
+        "type": "animation",
+        "key": "animations"
+      }
+    ]
+  },
+  "fonts": {
+    "files": [
+      {
+        "url": "assets/fronts/retro-pixel-arcade.otf.woff2",
+        "type": "font",
+        "key": "RetroPixel",
+        "fontType": "opentype"
+      },
+      {
+        "url": "assets/fronts/supercell-magic_0.ttf",
+        "type": "font",
+        "key": "SupercellMagic",
+        "fontType": "opentype"
+      }
+    ]
+  },
+  "warrior_animations": {
+    "files": [
+      {
+        "url": "assets/animations/warrior/warrior_idle_frame1.png",
+        "type": "image",
+        "key": "warrior_idle_frame1"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_idle_frame2.png",
+        "type": "image",
+        "key": "warrior_idle_frame2"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_walk_frame1.png",
+        "type": "image",
+        "key": "warrior_walk_frame1"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_walk_frame2.png",
+        "type": "image",
+        "key": "warrior_walk_frame2"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_jump_up_frame.png",
+        "type": "image",
+        "key": "warrior_jump_up_frame"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_jump_down_frame.png",
+        "type": "image",
+        "key": "warrior_jump_down_frame"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_throw_frame1.png",
+        "type": "image",
+        "key": "warrior_throw_frame1"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_throw_frame2.png",
+        "type": "image",
+        "key": "warrior_throw_frame2"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_die_frame1.png",
+        "type": "image",
+        "key": "warrior_die_frame1"
+      },
+      {
+        "url": "assets/animations/warrior/warrior_die_frame2.png",
+        "type": "image",
+        "key": "warrior_die_frame2"
+      }
+    ]
+  },
+  "enemy_animations": {
+    "files": [
+      {
+        "url": "assets/animations/enemies/enemy_idle_frame1.png",
+        "type": "image",
+        "key": "enemy_idle_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_idle_frame2.png",
+        "type": "image",
+        "key": "enemy_idle_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_walk_frame1.png",
+        "type": "image",
+        "key": "enemy_walk_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_walk_frame2.png",
+        "type": "image",
+        "key": "enemy_walk_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_throw_frame1.png",
+        "type": "image",
+        "key": "enemy_throw_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_throw_frame2.png",
+        "type": "image",
+        "key": "enemy_throw_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_die_frame1.png",
+        "type": "image",
+        "key": "enemy_die_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/enemy_die_frame2.png",
+        "type": "image",
+        "key": "enemy_die_frame2"
+      }
+    ]
+  },
+  "dung_maharaja_boss_animations": {
+    "files": [
+      {
+        "url": "assets/animations/bosses/dung_maharaja_idle_frame1.png",
+        "type": "image",
+        "key": "dung_maharaja_idle_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_idle_frame2.png",
+        "type": "image",
+        "key": "dung_maharaja_idle_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_walk_frame1.png",
+        "type": "image",
+        "key": "dung_maharaja_walk_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_walk_frame2.png",
+        "type": "image",
+        "key": "dung_maharaja_walk_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_attack_frame1.png",
+        "type": "image",
+        "key": "dung_maharaja_attack_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_attack_frame2.png",
+        "type": "image",
+        "key": "dung_maharaja_attack_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_die_frame1.png",
+        "type": "image",
+        "key": "dung_maharaja_die_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_die_frame2.png",
+        "type": "image",
+        "key": "dung_maharaja_die_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_side_view.png",
+        "type": "image",
+        "key": "dung_maharaja_side_view"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_front_view.png",
+        "type": "image",
+        "key": "dung_maharaja_front_view"
+      },
+      {
+        "url": "assets/animations/bosses/dung_maharaja_back_view.png",
+        "type": "image",
+        "key": "dung_maharaja_back_view"
+      }
+    ]
+  },
+  "temple_guardian_boss_animations": {
+    "files": [
+      {
+        "url": "assets/animations/bosses/temple_guardian_idle_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_idle_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_idle_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_idle_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_walk_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_walk_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_walk_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_walk_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_attack_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_attack_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_attack_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_attack_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_die_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_die_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_die_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_die_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_spear_thrust_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_spear_thrust_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_spear_thrust_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_spear_thrust_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_shield_bash_frame1.png",
+        "type": "image",
+        "key": "temple_guardian_shield_bash_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/temple_guardian_shield_bash_frame2.png",
+        "type": "image",
+        "key": "temple_guardian_shield_bash_frame2"
+      }
+    ]
+  },
+  "tilemaps": {
+    "files": [
+      {
+        "type": "tilemapTiledJSON",
+        "key": "village_festival_level_1",
+        "url": "assets/tilemaps/village_festival_level_1.json"
+      },
+      {
+        "type": "tilemapTiledJSON",
+        "key": "temple_courtyard_level_2",
+        "url": "assets/tilemaps/temple_courtyard_level_2.json"
+      },
+      {
+        "type": "tilemapTiledJSON",
+        "key": "royal_palace_level_3",
+        "url": "assets/tilemaps/royal_palace_level_3.json"
+      },
+      {
+        "type": "tilemapTiledJSON",
+        "key": "mountain_fort_level_4",
+        "url": "assets/tilemaps/mountain_fort_level_4.json"
+      },
+      {
+        "type": "tilemapTiledJSON",
+        "key": "factory_boss_level",
+        "url": "assets/tilemaps/factory_boss_level.json"
+      }
+    ]
+  },
+  "tilesets": {
+    "files": [
+      {
+        "type": "image",
+        "key": "indian_village_ground",
+        "url": "assets/tilesets/indian_village_ground.png"
+      },
+      {
+        "type": "image",
+        "key": "temple_stone_ground",
+        "url": "assets/tilesets/temple_stone_ground.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_marble_ground",
+        "url": "assets/tilesets/royal_marble_ground.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_stone_ground",
+        "url": "assets/tilesets/mountain_stone_ground.png"
+      }
+    ]
+  },
+  "doctor_dung_boss": {
+    "files": [
+      {
+        "type": "image",
+        "key": "Doctor Dung_side_view",
+        "url": "assets/images/bosses/Doctor Dung_side_view.png"
+      },
+      {
+        "type": "image",
+        "key": "Mechanical Cow Robot_side_view",
+        "url": "assets/images/bosses/Mechanical Cow Robot_side_view.png"
+      },
+      {
+        "type": "image",
+        "key": "mechanical_cow_projectile",
+        "url": "assets/images/bosses/mechanical_cow_projectile.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame1",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame1.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame2",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame2.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame3",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame3.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame4",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame4.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame5",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame5.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame6",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame6.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame7",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame7.png"
+      },
+      {
+        "type": "image",
+        "key": "improved_dung_splatter_vfx_frame8",
+        "url": "assets/images/bosses/improved_dung_splatter_vfx_frame8.png"
+      },
+      {
+        "type": "image",
+        "key": "factory_conveyor_belt",
+        "url": "assets/images/bosses/factory_conveyor_belt.png"
+      }
+    ]
+  },
+  "backgrounds": {
+    "files": [
+      {
+        "type": "image",
+        "key": "indian_festival_background",
+        "url": "assets/images/backgrounds/indian_festival_background.png"
+      },
+      {
+        "type": "image",
+        "key": "stage_select_background",
+        "url": "assets/images/backgrounds/stage_select_background.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_palace_background",
+        "url": "assets/images/backgrounds/royal_palace_background.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_fortress_background",
+        "url": "assets/images/backgrounds/mountain_fortress_background.png"
+      },
+      {
+        "type": "image",
+        "key": "doctor_dung_boss_arena_background",
+        "url": "assets/images/backgrounds/doctor_dung_boss_arena_background.png"
+      },
+      {
+        "type": "image",
+        "key": "temple_courtyard_background",
+        "url": "assets/images/backgrounds/temple_courtyard_background.png"
+      }
+    ]
+  },
+  "ui_images": {
+    "files": [
+      {
+        "type": "image",
+        "key": "gorehabba_warrior_title",
+        "url": "assets/images/ui/gorehabba_warrior_title.png"
+      },
+      {
+        "type": "image",
+        "key": "giant_toilet_portal",
+        "url": "assets/images/ui/giant_toilet_portal.png"
+      }
+    ]
+  },
+  "boss_portraits": {
+    "files": [
+      {
+        "type": "image",
+        "key": "dung_maharaja_boss_portrait",
+        "url": "assets/images/ui/dung_maharaja_boss_portrait.png"
+      },
+      {
+        "type": "image",
+        "key": "temple_guardian_boss_portrait",
+        "url": "assets/images/ui/temple_guardian_boss_portrait.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_emperor_boss_portrait",
+        "url": "assets/images/ui/royal_emperor_boss_portrait.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_lord_boss_portrait",
+        "url": "assets/images/ui/mountain_lord_boss_portrait.png"
+      }
+    ]
+  },
+  "projectiles": {
+    "files": [
+      {
+        "type": "image",
+        "key": "cow_dung_projectile",
+        "url": "assets/images/effects/cow_dung_projectile.png"
+      },
+      {
+        "type": "image",
+        "key": "charge_dung_shot",
+        "url": "assets/images/effects/charge_dung_shot.png"
+      },
+      {
+        "type": "image",
+        "key": "dung_charge_effect_1",
+        "url": "assets/images/effects/dung_charge_effect_1.png"
+      },
+      {
+        "type": "image",
+        "key": "dung_charge_effect_2",
+        "url": "assets/images/effects/dung_charge_effect_2.png"
+      },
+      {
+        "type": "image",
+        "key": "dung_charge_effect_3",
+        "url": "assets/images/effects/dung_charge_effect_3.png"
+      },
+      {
+        "type": "image",
+        "key": "water_splash_vfx",
+        "url": "assets/images/effects/water_splash_vfx.png"
+      },
+      {
+        "type": "image",
+        "key": "dhol_player_prone_flat",
+        "url": "assets/images/effects/dhol_player_prone_flat.png"
+      },
+      {
+        "type": "image",
+        "key": "death_explosion_frame1",
+        "url": "assets/images/effects/death_explosion_frame1.png"
+      },
+      {
+        "type": "image",
+        "key": "death_explosion_frame2",
+        "url": "assets/images/effects/death_explosion_frame2.png"
+      },
+      {
+        "type": "image",
+        "key": "death_explosion_frame3",
+        "url": "assets/images/effects/death_explosion_frame3.png"
+      },
+      {
+        "type": "image",
+        "key": "dung_flask",
+        "url": "assets/images/effects/dung_flask.png"
+      },
+      {
+        "type": "image",
+        "key": "dung_explosion_effect",
+        "url": "assets/images/effects/dung_explosion_effect.png"
+      }
+    ]
+  },
+  "powerups": {
+    "files": [
+      {
+        "type": "image",
+        "key": "milk_health_powerup",
+        "url": "assets/images/powerups/milk_health_powerup.png"
+      }
+    ]
+  },
+  "new_enemy_animations": {
+    "files": [
+      {
+        "url": "assets/animations/enemies/rangoli_artist_idle_frame1.png",
+        "type": "image",
+        "key": "rangoli_artist_idle_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_idle_frame2.png",
+        "type": "image",
+        "key": "rangoli_artist_idle_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_walk_frame1.png",
+        "type": "image",
+        "key": "rangoli_artist_walk_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_walk_frame2.png",
+        "type": "image",
+        "key": "rangoli_artist_walk_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_throw_frame1.png",
+        "type": "image",
+        "key": "rangoli_artist_throw_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_throw_frame2.png",
+        "type": "image",
+        "key": "rangoli_artist_throw_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_die_frame1.png",
+        "type": "image",
+        "key": "rangoli_artist_die_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/rangoli_artist_die_frame2.png",
+        "type": "image",
+        "key": "rangoli_artist_die_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_idle_frame1.png",
+        "type": "image",
+        "key": "dhol_player_idle_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_idle_frame2.png",
+        "type": "image",
+        "key": "dhol_player_idle_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_walk_frame1.png",
+        "type": "image",
+        "key": "dhol_player_walk_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_walk_frame2.png",
+        "type": "image",
+        "key": "dhol_player_walk_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_attack_frame1.png",
+        "type": "image",
+        "key": "dhol_player_attack_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_attack_frame2.png",
+        "type": "image",
+        "key": "dhol_player_attack_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_die_frame1.png",
+        "type": "image",
+        "key": "dhol_player_die_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_die_frame2.png",
+        "type": "image",
+        "key": "dhol_player_die_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_slide_tackle_frame1.png",
+        "type": "image",
+        "key": "dhol_player_slide_tackle_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_slide_tackle_frame2.png",
+        "type": "image",
+        "key": "dhol_player_slide_tackle_frame2"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_cartwheel_frame1.png",
+        "type": "image",
+        "key": "dhol_player_cartwheel_frame1"
+      },
+      {
+        "url": "assets/animations/enemies/dhol_player_cartwheel_frame2.png",
+        "type": "image",
+        "key": "dhol_player_cartwheel_frame2"
+      }
+    ]
+  },
+  "decorations": {
+    "files": [
+      {
+        "type": "image",
+        "key": "festival_banners_variant_1",
+        "url": "assets/images/decorations/festival_banners_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "festival_banners_variant_2",
+        "url": "assets/images/decorations/festival_banners_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "marigold_garlands_variant_1",
+        "url": "assets/images/decorations/marigold_garlands_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "marigold_garlands_variant_2",
+        "url": "assets/images/decorations/marigold_garlands_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "ceremonial_pots_variant_1",
+        "url": "assets/images/decorations/ceremonial_pots_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "ceremonial_pots_variant_2",
+        "url": "assets/images/decorations/ceremonial_pots_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "festival_lamps_variant_1",
+        "url": "assets/images/decorations/festival_lamps_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "festival_lamps_variant_2",
+        "url": "assets/images/decorations/festival_lamps_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "rangoli_patterns_variant_1",
+        "url": "assets/images/decorations/rangoli_patterns_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "rangoli_patterns_variant_2",
+        "url": "assets/images/decorations/rangoli_patterns_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_banners_variant_1",
+        "url": "assets/images/decorations/royal_banners_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_banners_variant_2",
+        "url": "assets/images/decorations/royal_banners_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_vases_variant_1",
+        "url": "assets/images/decorations/golden_vases_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_vases_variant_2",
+        "url": "assets/images/decorations/golden_vases_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_pillars_variant_1",
+        "url": "assets/images/decorations/marble_pillars_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_pillars_variant_2",
+        "url": "assets/images/decorations/marble_pillars_variant_2.png"
+      }
+    ]
+  },
+  "background_musics": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "festival_theme",
+        "url": "assets/sounds/music/festival_theme.wav"
+      },
+      {
+        "type": "audio",
+        "key": "village_festival_music",
+        "url": "assets/sounds/music/village_festival_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "temple_courtyard_music",
+        "url": "assets/sounds/music/temple_courtyard_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "boss_battle_music",
+        "url": "assets/sounds/music/boss_battle_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "mountain_fortress_music",
+        "url": "assets/sounds/music/mountain_fortress_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "royal_palace_music",
+        "url": "assets/sounds/music/royal_palace_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "royal_palace_epic_music",
+        "url": "assets/sounds/music/royal_palace_epic_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "royal_palace_serene_music",
+        "url": "assets/sounds/music/royal_palace_serene_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "stage_select_music",
+        "url": "assets/sounds/music/stage_select_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "title_screen_music",
+        "url": "assets/sounds/music/title_screen_music.wav"
+      },
+      {
+        "type": "audio",
+        "key": "doctor_dung_boss_theme",
+        "url": "assets/sounds/music/doctor_dung_boss_theme.mp3"
+      }
+    ]
+  },
+  "royal_palace_decorations": {
+    "files": [
+      {
+        "type": "image",
+        "key": "royal_banners_variant_1",
+        "url": "https://cdn-game-mcp.gambo.ai/f00b52a5-8a40-4001-b12d-b04bb1a4bc5d/decorations/festival_banners_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_banners_variant_2",
+        "url": "https://cdn-game-mcp.gambo.ai/86e4fdc6-7fd6-4a0f-9b48-2fb7c5b0d2c2/decorations/festival_banners_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_vases_variant_1",
+        "url": "https://cdn-game-mcp.gambo.ai/9e1f9b4a-24ba-4c0d-b92c-e7b08c9d4f6e/decorations/ceremonial_pots_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_vases_variant_2",
+        "url": "https://cdn-game-mcp.gambo.ai/53c1e7c9-f14a-452e-90bd-31ea07088b35/decorations/ceremonial_pots_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_pillars_variant_1",
+        "url": "https://cdn-game-mcp.gambo.ai/bcdd3dd6-2c7a-4b76-b69b-ab8c5e1e7c87/decorations/festival_lamps_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_pillars_variant_2",
+        "url": "https://cdn-game-mcp.gambo.ai/81c1c89a-6bc9-4d9e-af5a-b73adde28c9f/decorations/festival_lamps_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_tapestries_variant_1",
+        "url": "assets/images/misc/royal_tapestries_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "royal_tapestries_variant_2",
+        "url": "assets/images/misc/royal_tapestries_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_chandeliers_variant_1",
+        "url": "assets/images/misc/golden_chandeliers_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "golden_chandeliers_variant_2",
+        "url": "assets/images/misc/golden_chandeliers_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_statues_variant_1",
+        "url": "assets/images/misc/marble_statues_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "marble_statues_variant_2",
+        "url": "assets/images/misc/marble_statues_variant_2.png"
+      }
+    ]
+  },
+  "mountain_fortress_decorations": {
+    "files": [
+      {
+        "type": "image",
+        "key": "mountain_banners_variant_1",
+        "url": "assets/images/misc/mountain_banners_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_banners_variant_2",
+        "url": "assets/images/misc/mountain_banners_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "stone_cairns_variant_1",
+        "url": "assets/images/misc/stone_cairns_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "stone_cairns_variant_2",
+        "url": "assets/images/misc/stone_cairns_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "fortress_torches_variant_1",
+        "url": "assets/images/misc/fortress_torches_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "fortress_torches_variant_2",
+        "url": "assets/images/misc/fortress_torches_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_shrines_variant_1",
+        "url": "assets/images/misc/mountain_shrines_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "mountain_shrines_variant_2",
+        "url": "assets/images/misc/mountain_shrines_variant_2.png"
+      },
+      {
+        "type": "image",
+        "key": "stone_watchtowers_variant_1",
+        "url": "assets/images/misc/stone_watchtowers_variant_1.png"
+      },
+      {
+        "type": "image",
+        "key": "stone_watchtowers_variant_2",
+        "url": "assets/images/misc/stone_watchtowers_variant_2.png"
+      }
+    ]
+  },
+  "royal_emperor_boss_animations": {
+    "files": [
+      {
+        "url": "assets/animations/bosses/Royal Emperor_side_view.png",
+        "type": "image",
+        "key": "Royal Emperor_side_view"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_scepter_slam_frame1.png",
+        "type": "image",
+        "key": "royal_emperor_scepter_slam_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_scepter_slam_frame2.png",
+        "type": "image",
+        "key": "royal_emperor_scepter_slam_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_royal_orb_cast_frame1.png",
+        "type": "image",
+        "key": "royal_emperor_royal_orb_cast_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_royal_orb_cast_frame2.png",
+        "type": "image",
+        "key": "royal_emperor_royal_orb_cast_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_golden_wave_frame1.png",
+        "type": "image",
+        "key": "royal_emperor_golden_wave_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/royal_emperor_golden_wave_frame2.png",
+        "type": "image",
+        "key": "royal_emperor_golden_wave_frame2"
+      }
+    ]
+  },
+  "mountain_lord_boss_animations": {
+    "files": [
+      {
+        "url": "assets/animations/bosses/Mountain Lord_side_view.png",
+        "type": "image",
+        "key": "Mountain Lord_side_view"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_boulder_throw_frame1.png",
+        "type": "image",
+        "key": "mountain_lord_boulder_throw_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_boulder_throw_frame2.png",
+        "type": "image",
+        "key": "mountain_lord_boulder_throw_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_earthquake_stomp_frame1.png",
+        "type": "image",
+        "key": "mountain_lord_earthquake_stomp_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_earthquake_stomp_frame2.png",
+        "type": "image",
+        "key": "mountain_lord_earthquake_stomp_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_stone_spear_throw_frame1.png",
+        "type": "image",
+        "key": "mountain_lord_stone_spear_throw_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/mountain_lord_stone_spear_throw_frame2.png",
+        "type": "image",
+        "key": "mountain_lord_stone_spear_throw_frame2"
+      }
+    ]
+  },
+  "boss_projectiles": {
+    "files": [
+      {
+        "url": "assets/images/misc/royal_golden_orb.png",
+        "type": "image",
+        "key": "royal_golden_orb"
+      },
+      {
+        "url": "assets/images/misc/golden_wave_effect.png",
+        "type": "image",
+        "key": "golden_wave_effect"
+      },
+      {
+        "url": "assets/images/misc/mountain_boulder.png",
+        "type": "image",
+        "key": "mountain_boulder"
+      },
+      {
+        "url": "assets/images/misc/stone_spear_projectile.png",
+        "type": "image",
+        "key": "stone_spear_projectile"
+      },
+      {
+        "url": "assets/images/misc/earthquake_crack_effect.png",
+        "type": "image",
+        "key": "earthquake_crack_effect"
+      },
+      {
+        "url": "assets/images/misc/turd_landmine.png",
+        "type": "image",
+        "key": "turd_landmine"
+      },
+      {
+        "url": "assets/images/misc/magic_toilet_paper.png",
+        "type": "image",
+        "key": "magic_toilet_paper"
+      },
+      {
+        "url": "assets/images/misc/turd_landmine_explosion.png",
+        "type": "image",
+        "key": "turd_landmine_explosion"
+      }
+    ]
+  },
+  "flying_cow_animations": {
+    "files": [
+      {
+        "url": "assets/images/misc/flying_cow_idle_frame1.png",
+        "type": "image",
+        "key": "flying_cow_idle_frame1"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_idle_frame2.png",
+        "type": "image",
+        "key": "flying_cow_idle_frame2"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_fly_frame1.png",
+        "type": "image",
+        "key": "flying_cow_fly_frame1"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_fly_frame2.png",
+        "type": "image",
+        "key": "flying_cow_fly_frame2"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_attack_frame1.png",
+        "type": "image",
+        "key": "flying_cow_attack_frame1"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_attack_frame2.png",
+        "type": "image",
+        "key": "flying_cow_attack_frame2"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_die_frame1.png",
+        "type": "image",
+        "key": "flying_cow_die_frame1"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_die_frame2.png",
+        "type": "image",
+        "key": "flying_cow_die_frame2"
+      },
+      {
+        "url": "assets/images/misc/flying_cow_side_view.png",
+        "type": "image",
+        "key": "flying_cow_side_view"
+      },
+      {
+        "url": "assets/images/misc/milk_projectile.png",
+        "type": "image",
+        "key": "milk_projectile"
+      }
+    ]
+  },
+  "sound_effects": {
+    "files": [
+      {
+        "type": "audio",
+        "key": "cow_moo",
+        "url": "assets/sounds/effects/cow_moo.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "wing_flap",
+        "url": "assets/sounds/effects/wing_flap.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "milk_spray",
+        "url": "assets/sounds/effects/milk_spray.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "warrior_jump",
+        "url": "assets/sounds/effects/warrior_jump.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "collect_item",
+        "url": "assets/sounds/effects/collect_item.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "boss_defeated",
+        "url": "assets/sounds/effects/boss_defeated.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "dung_throw",
+        "url": "assets/sounds/effects/dung_throw.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_death_1",
+        "url": "assets/sounds/effects/enemy_death_1.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_death_2",
+        "url": "assets/sounds/effects/enemy_death_2.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_death_3",
+        "url": "assets/sounds/effects/enemy_death_3.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_death_4",
+        "url": "assets/sounds/effects/enemy_death_4.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_death_5",
+        "url": "assets/sounds/effects/enemy_death_5.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "rangoli_artist_death_1",
+        "url": "assets/sounds/effects/rangoli_artist_death_1.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "rangoli_artist_death_2",
+        "url": "assets/sounds/effects/rangoli_artist_death_2.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "rangoli_artist_death_3",
+        "url": "assets/sounds/effects/rangoli_artist_death_3.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "dung_splat",
+        "url": "assets/sounds/effects/dung_splat.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "splash_effect",
+        "url": "assets/sounds/effects/splash_effect.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "toilet_flush",
+        "url": "assets/sounds/effects/toilet_flush.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "sewage_double_jump",
+        "url": "assets/sounds/effects/sewage_double_jump.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "ability_learned",
+        "url": "assets/sounds/effects/ability_learned.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "magic_tp_ride",
+        "url": "assets/sounds/effects/magic_tp_ride.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "ui_select",
+        "url": "assets/sounds/effects/ui_select.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "player_hurt",
+        "url": "assets/sounds/effects/player_hurt.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "enemy_hit",
+        "url": "assets/sounds/effects/enemy_hit.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "game_over",
+        "url": "assets/sounds/effects/game_over.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "level_complete",
+        "url": "assets/sounds/effects/level_complete.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "charge_dung_buildup",
+        "url": "assets/sounds/effects/charge_dung_buildup.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "improved_dung_splat",
+        "url": "assets/sounds/effects/improved_dung_splat.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "royal_scepter_slam",
+        "url": "assets/sounds/effects/royal_scepter_slam.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "magical_orb_cast",
+        "url": "assets/sounds/effects/magical_orb_cast.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "golden_wave_attack",
+        "url": "assets/sounds/effects/golden_wave_attack.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "boulder_throw",
+        "url": "assets/sounds/effects/boulder_throw.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "earthquake_stomp",
+        "url": "assets/sounds/effects/earthquake_stomp.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "stone_spear_throw",
+        "url": "assets/sounds/effects/stone_spear_throw.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "boulder_crash",
+        "url": "assets/sounds/effects/boulder_crash.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "royal_emperor_roar",
+        "url": "assets/sounds/effects/royal_emperor_roar.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "mountain_lord_roar",
+        "url": "assets/sounds/effects/mountain_lord_roar.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "player_death_explosion",
+        "url": "assets/sounds/effects/player_death_explosion.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "mechanical_roar",
+        "url": "assets/sounds/effects/mechanical_roar.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "steam_blast",
+        "url": "assets/sounds/effects/steam_blast.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "robot_cow_charge",
+        "url": "assets/sounds/effects/robot_cow_charge.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "factory_ambience",
+        "url": "assets/sounds/effects/factory_ambience.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "turd_landmine_deploy",
+        "url": "assets/sounds/effects/turd_landmine_deploy.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "turd_landmine_explosion",
+        "url": "assets/sounds/effects/turd_landmine_explosion.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "turd_landmine_warning",
+        "url": "assets/sounds/effects/turd_landmine_warning.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "magic_tp_ride_cooldown",
+        "url": "assets/sounds/effects/magic_tp_ride_cooldown.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "slide_tackle_whoosh",
+        "url": "assets/sounds/effects/slide_tackle_whoosh.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "ground_slide",
+        "url": "assets/sounds/effects/ground_slide.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "instant_milk_gulp",
+        "url": "assets/sounds/effects/instant_milk_gulp.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "charge_dung_shot_fire",
+        "url": "assets/sounds/effects/charge_dung_shot_fire.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "metal_clang_bounce",
+        "url": "assets/sounds/effects/metal_clang_bounce.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "final_victory_fanfare",
+        "url": "assets/sounds/effects/final_victory_fanfare.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "dung_flask_throw",
+        "url": "assets/sounds/effects/dung_flask_throw.mp3"
+      },
+      {
+        "type": "audio",
+        "key": "dung_flask_explosion",
+        "url": "assets/sounds/effects/dung_flask_explosion.mp3"
+      }
+    ]
+  },
+  "doctor_dung_boss_animations": {
+    "files": [
+      {
+        "url": "assets/animations/bosses/Doctor Dung_side_view.png",
+        "type": "image",
+        "key": "Doctor Dung_side_view"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_idle_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_idle_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_idle_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_idle_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_walk_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_walk_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_walk_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_walk_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_throw_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_throw_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_throw_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_throw_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_steam_blast_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_steam_blast_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_steam_blast_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_steam_blast_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_summon_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_summon_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_summon_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_summon_frame2"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_die_frame1.png",
+        "type": "image",
+        "key": "doctor_dung_die_frame1"
+      },
+      {
+        "url": "assets/animations/bosses/doctor_dung_die_frame2.png",
+        "type": "image",
+        "key": "doctor_dung_die_frame2"
+      }
+    ]
+  },
+  "meta": {
+    "app": "Gambo AI",
+    "version": 1,
+    "showAllFilesInBlocks": false
+  }
+}

@@ -1,0 +1,923 @@
+{
+  "anims": [
+    {
+      "key": "warrior_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "warrior_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "warrior_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "warrior_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.437,
+      "originY": 1.0
+    },
+    {
+      "key": "warrior_jump_up_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_jump_up_frame",
+          "duration": 300
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.224,
+      "originY": 1.0
+    },
+    {
+      "key": "warrior_jump_down_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_jump_down_frame",
+          "duration": 400
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.224,
+      "originY": 1.0
+    },
+    {
+      "key": "warrior_throw_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_throw_frame1",
+          "duration": 50
+        },
+        {
+          "key": "warrior_throw_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.186,
+      "originY": 1.0
+    },
+    {
+      "key": "warrior_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "warrior_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "warrior_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.198,
+      "originY": 1.0
+    },
+    {
+      "key": "enemy_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "enemy_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "enemy_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "enemy_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "enemy_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "enemy_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.472,
+      "originY": 1.0
+    },
+    {
+      "key": "enemy_throw_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "enemy_throw_frame1",
+          "duration": 50
+        },
+        {
+          "key": "enemy_throw_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.202,
+      "originY": 1.0
+    },
+    {
+      "key": "enemy_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "enemy_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "enemy_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.233,
+      "originY": 1.0
+    },
+    {
+      "key": "rangoli_artist_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "rangoli_artist_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "rangoli_artist_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "rangoli_artist_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "rangoli_artist_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "rangoli_artist_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "rangoli_artist_throw_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "rangoli_artist_throw_frame1",
+          "duration": 50
+        },
+        {
+          "key": "rangoli_artist_throw_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.18,
+      "originY": 1.0
+    },
+    {
+      "key": "rangoli_artist_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "rangoli_artist_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "rangoli_artist_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.176,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "dhol_player_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "dhol_player_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.445,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_attack_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_attack_frame1",
+          "duration": 50
+        },
+        {
+          "key": "dhol_player_attack_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.201,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "dhol_player_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.199,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_slide_tackle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_slide_tackle_frame1",
+          "duration": 200
+        },
+        {
+          "key": "dhol_player_slide_tackle_frame2",
+          "duration": 400
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.216,
+      "originY": 1.0
+    },
+    {
+      "key": "dhol_player_cartwheel_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dhol_player_cartwheel_frame1",
+          "duration": 300
+        },
+        {
+          "key": "dhol_player_cartwheel_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.302,
+      "originY": 1.0
+    },
+    {
+      "key": "dung_maharaja_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dung_maharaja_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "dung_maharaja_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "dung_maharaja_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dung_maharaja_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "dung_maharaja_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.484,
+      "originY": 1.0
+    },
+    {
+      "key": "dung_maharaja_attack_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dung_maharaja_attack_frame1",
+          "duration": 50
+        },
+        {
+          "key": "dung_maharaja_attack_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.267,
+      "originY": 1.0
+    },
+    {
+      "key": "dung_maharaja_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "dung_maharaja_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "dung_maharaja_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.255,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "temple_guardian_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_walk_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "temple_guardian_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_attack_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_attack_frame1",
+          "duration": 50
+        },
+        {
+          "key": "temple_guardian_attack_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.177,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "temple_guardian_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.204,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_spear_thrust_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_spear_thrust_frame1",
+          "duration": 40
+        },
+        {
+          "key": "temple_guardian_spear_thrust_frame2",
+          "duration": 120
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.206,
+      "originY": 1.0
+    },
+    {
+      "key": "temple_guardian_shield_bash_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "temple_guardian_shield_bash_frame1",
+          "duration": 50
+        },
+        {
+          "key": "temple_guardian_shield_bash_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.184,
+      "originY": 1.0
+    },
+    {
+      "key": "royal_emperor_scepter_slam_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "royal_emperor_scepter_slam_frame1",
+          "duration": 80
+        },
+        {
+          "key": "royal_emperor_scepter_slam_frame2",
+          "duration": 120
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.217,
+      "originY": 1.0
+    },
+    {
+      "key": "flying_cow_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "flying_cow_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "flying_cow_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "flying_cow_fly_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "flying_cow_fly_frame1",
+          "duration": 400
+        },
+        {
+          "key": "flying_cow_fly_frame2",
+          "duration": 400
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.322,
+      "originY": 1.0
+    },
+    {
+      "key": "flying_cow_attack_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "flying_cow_attack_frame1",
+          "duration": 150
+        },
+        {
+          "key": "flying_cow_attack_frame2",
+          "duration": 200
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.244,
+      "originY": 1.0
+    },
+    {
+      "key": "flying_cow_die_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "flying_cow_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "flying_cow_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.373,
+      "originY": 1.0
+    },
+    {
+      "key": "royal_emperor_royal_orb_cast_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "royal_emperor_royal_orb_cast_frame1",
+          "duration": 60
+        },
+        {
+          "key": "royal_emperor_royal_orb_cast_frame2",
+          "duration": 90
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.203,
+      "originY": 1.0
+    },
+    {
+      "key": "royal_emperor_golden_wave_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "royal_emperor_golden_wave_frame1",
+          "duration": 100
+        },
+        {
+          "key": "royal_emperor_golden_wave_frame2",
+          "duration": 150
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.175,
+      "originY": 1.0
+    },
+    {
+      "key": "royal_emperor_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Royal Emperor_side_view",
+          "duration": 1000
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "mountain_lord_boulder_throw_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "mountain_lord_boulder_throw_frame1",
+          "duration": 90
+        },
+        {
+          "key": "mountain_lord_boulder_throw_frame2",
+          "duration": 110
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.237,
+      "originY": 1.0
+    },
+    {
+      "key": "mountain_lord_earthquake_stomp_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "mountain_lord_earthquake_stomp_frame1",
+          "duration": 70
+        },
+        {
+          "key": "mountain_lord_earthquake_stomp_frame2",
+          "duration": 130
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.281,
+      "originY": 1.0
+    },
+    {
+      "key": "mountain_lord_stone_spear_throw_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "mountain_lord_stone_spear_throw_frame1",
+          "duration": 60
+        },
+        {
+          "key": "mountain_lord_stone_spear_throw_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.249,
+      "originY": 1.0
+    },
+    {
+      "key": "mountain_lord_idle_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Mountain Lord_side_view",
+          "duration": 1000
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_idle_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 1000
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_walk_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 500
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_throw_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 300
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_steam_blast_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 400
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_summon_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 600
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_die_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "Doctor Dung_side_view",
+          "duration": 1500
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "improved_dung_splatter_vfx_anim",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "improved_dung_splatter_vfx_frame1",
+          "duration": 50
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame2",
+          "duration": 50
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame3",
+          "duration": 60
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame4",
+          "duration": 60
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame5",
+          "duration": 70
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame6",
+          "duration": 70
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame7",
+          "duration": 70
+        },
+        {
+          "key": "improved_dung_splatter_vfx_frame8",
+          "duration": 70
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_idle_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_idle_frame1",
+          "duration": 800
+        },
+        {
+          "key": "doctor_dung_idle_frame2",
+          "duration": 800
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.5,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_walk_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_walk_frame1",
+          "duration": 300
+        },
+        {
+          "key": "doctor_dung_walk_frame2",
+          "duration": 300
+        }
+      ],
+      "repeat": -1,
+      "originX": 0.469,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_throw_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_throw_frame1",
+          "duration": 50
+        },
+        {
+          "key": "doctor_dung_throw_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.192,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_steam_blast_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_steam_blast_frame1",
+          "duration": 50
+        },
+        {
+          "key": "doctor_dung_steam_blast_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.188,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_summon_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_summon_frame1",
+          "duration": 50
+        },
+        {
+          "key": "doctor_dung_summon_frame2",
+          "duration": 100
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.217,
+      "originY": 1.0
+    },
+    {
+      "key": "doctor_dung_die_anim_R",
+      "type": "frame",
+      "frames": [
+        {
+          "key": "doctor_dung_die_frame1",
+          "duration": 800
+        },
+        {
+          "key": "doctor_dung_die_frame2",
+          "duration": 1000
+        }
+      ],
+      "repeat": 0,
+      "originX": 0.244,
+      "originY": 1.0
+    }
+  ]
+}

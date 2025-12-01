@@ -1,0 +1,158 @@
+{
+  "screenSize": {
+    "width": {
+      "value": 1152,
+      "type": "number",
+      "description": "Screen width"
+    },
+    "height": {
+      "value": 768,
+      "type": "number",
+      "description": "Screen height"
+    }
+  },
+  "debugConfig": {
+    "debug": {
+      "value": false,
+      "type": "boolean",
+      "description": "Enable debug mode"
+    }
+  },
+  "renderConfig": {
+    "pixelArt": {
+      "value": true,
+      "type": "boolean",
+      "description": "Whether to enable pixel art rendering"
+    }
+  },
+  "playerConfig": {
+    "maxHealth": {
+      "value": 100,
+      "type": "number",
+      "description": "Player's maximum health"
+    },
+    "walkSpeed": {
+      "value": 350,
+      "type": "number",
+      "description": "Player's walking speed"
+    },
+    "jumpPower": {
+      "value": 800,
+      "type": "number",
+      "description": "Player's jumping power"
+    },
+    "gravityY": {
+      "value": 1200,
+      "type": "number",
+      "description": "Player's gravity force"
+    },
+    "hurtingDuration": {
+      "value": 100,
+      "type": "number",
+      "description": "Player's hurt stun duration in milliseconds"
+    },
+    "invulnerableTime": {
+      "value": 1500,
+      "type": "number",
+      "description": "Player's invulnerable time after getting hurt in milliseconds"
+    },
+    "doubleJumpCooldown": {
+      "value": 5000,
+      "type": "number",
+      "description": "Double jump cooldown time in milliseconds"
+    },
+    "doubleJumpPower": {
+      "value": 750,
+      "type": "number",
+      "description": "Double jump power (less than normal jump)"
+    }
+  },
+  "enemyConfig": {
+    "maxHealth": {
+      "value": 60,
+      "type": "number",
+      "description": "Enemy's maximum health"
+    },
+    "walkSpeed": {
+      "value": 140,
+      "type": "number",
+      "description": "Enemy's walking speed"
+    },
+    "gravityY": {
+      "value": 1200,
+      "type": "number",
+      "description": "Enemy's gravity force"
+    },
+    "attackCooldown": {
+      "value": 2500,
+      "type": "number",
+      "description": "Enemy's attack cooldown in milliseconds"
+    },
+    "directionChangeDelay": {
+      "value": 600,
+      "type": "number",
+      "description": "Enemy's direction change delay in milliseconds"
+    },
+    "contactDamage": {
+      "value": 35,
+      "type": "number",
+      "description": "Damage enemies deal on contact"
+    },
+    "meleeDamage": {
+      "value": 40,
+      "type": "number",
+      "description": "Damage enemies deal with melee attacks"
+    },
+    "rangedDamage": {
+      "value": 25,
+      "type": "number",
+      "description": "Damage enemies deal with projectiles"
+    }
+  },
+  "projectileConfig": {
+    "speed": {
+      "value": 400,
+      "type": "number",
+      "description": "Projectile speed"
+    },
+    "damage": {
+      "value": 25,
+      "type": "number",
+      "description": "Projectile damage"
+    }
+  },
+  "powerupConfig": {
+    "healthRestoreAmount": {
+      "value": 40,
+      "type": "number",
+      "description": "Amount of health restored by health powerup"
+    },
+    "dropRate": {
+      "value": 15,
+      "type": "number",
+      "description": "Percentage chance for enemies to drop health powerups (10-15%)"
+    }
+  },
+  "bossConfig": {
+    "bossWalkSpeed": {
+      "value": 160,
+      "type": "number",
+      "description": "Boss walking speed (doubled for aggressive combat)"
+    },
+    "bossGravity": {
+      "value": 1200,
+      "type": "number",
+      "description": "Boss gravity force"
+    },
+    "bossInvulnerableTime": {
+      "value": 1000,
+      "type": "number",
+      "description": "Boss invulnerable time after taking damage"
+    },
+    "finalBossHealth": {
+      "value": 1600,
+      "type": "number",
+      "description": "Final boss (Doctor Dung) health"
+    }
+  }
+}
